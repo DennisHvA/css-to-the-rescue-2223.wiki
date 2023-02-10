@@ -7,9 +7,14 @@ Bedieningspaneel
 Mijn idee is om een Playstation 3 controller te maken als bedieningspaneel en hier een tv bij te maken. Het is idee is dat je de Playstation aan kan doen en in het menu kan komen. Hier kan je allemaal functionaliteiten doen zoals een game opstarten. 
 
 ## CSS Technieken en uitdagingen:
-Radio buttons als knoppen gebruiken. 
+* Radio buttons als knoppen gebruiken.
+* Lastige selectoren
 
 ## (Breakdown)Schets:
-Resources:
-[game](https://www.youtube.com/watch?v=PGh3tm78aoM)
-![controller](https://d1o0zx25fn5p70.cloudfront.net/FXX6lKQvCVrDj9XCQa32ZmazQo8=/fit-in/350x350/noupscale/assets.rebuy.de/products/000/082/747/covers/main.jpeg?t=1616250501)
+Inspiratie:
+[controller](https://www.ps3gameskopen.nl/images/thumbnails/924/924/detailed/5/61nyaUEzFlL._AC_.jpg)
+[game intro](https://www.youtube.com/watch?v=PGh3tm78aoM)
+[menu animation code](https://codepen.io/alphardex/pen/poPZNwE?editors=0110)
+[menu van andere playstation code](https://codepen.io/Pixmy/pen/qaYQoV)
+[game screen](https://i.ytimg.com/vi/UgbwVY0j4aA/maxresdefault.jpg)
+[ps3 menu](https://manuals.playstation.net/document/pl/ps3/current/imgs/xmb001.jpg)
