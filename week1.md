@@ -9,4 +9,7 @@ Mijn idee is om een Playstation 3 controller te maken als bedieningspaneel en hi
 ## CSS Technieken en uitdagingen:
 Radio buttons als knoppen gebruiken. 
 
-## (Breakdown)Schets
+## (Breakdown)Schets:
+Resources:
+[game](https://www.youtube.com/watch?v=PGh3tm78aoM)
+![controller](https://d1o0zx25fn5p70.cloudfront.net/FXX6lKQvCVrDj9XCQa32ZmazQo8=/fit-in/350x350/noupscale/assets.rebuy.de/products/000/082/747/covers/main.jpeg?t=1616250501)
