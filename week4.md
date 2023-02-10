@@ -1,4 +1,4 @@
-Week 4 - Afronding
+# Afronding
 Bespreek je eindresultaat. ('praatje met plaatjes').
 Wat ging er soepel , wat was lastig en waar ben je trots op.
 Welke experimenten heb je gedaan die die 'mislukt' zijn.
