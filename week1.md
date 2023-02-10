@@ -18,3 +18,4 @@ Inspiratie:
 * [menu van andere playstation code](https://codepen.io/Pixmy/pen/qaYQoV)
 * [game screen](https://i.ytimg.com/vi/UgbwVY0j4aA/maxresdefault.jpg)
 * [ps3 menu](https://manuals.playstation.net/document/pl/ps3/current/imgs/xmb001.jpg)
+* [uitleg sanne](https://codepen.io/shooft/pen/oNMrBrR)
