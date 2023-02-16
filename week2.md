@@ -12,15 +12,15 @@ Met de schaduwen maken is erg veel mislukt. Zoals op de bovenstaande afbeelding 
 
 Op de een of andere manier was het onmogelijk om een box shadow op een driehoek te zetten. Na veel prutsen met door bijvoorbeeld de after door een nieuwe div te vervangen werkte dit ook niet. Ik heb dit uiteindelijk opgelost door naast een after ook een before te maken, die zwart de maken en een drop shadow op te zetten. Een drop shadow op de after zetten kon wel, maar dit was veels te ligt. 
 
-Waar ik ook mee bezig was met inset. Naast een schaduw wilde ik ook highlights om het wat meer 3d te maken. Hier was het ongeveer hetzelfde verhaal. op de div lukte het, maar op de after niet. Ik heb al een tijd moeten zoeken hoe je dit moest doen, want dit had ik nog nooit gedaan. Toen kwam ik erachter dat je kan doen door inset te gebruiken op een box shadow. Maar het zoals net, een box-shadow kan niet op een driehoek. Ik heb niets anders gevonden dan een drop shadow gebruiken en deze naar beneden te laten gaan.
+Waar ik ook mee bezig was met inset. Naast een schaduw wilde ik ook highlights om het wat meer 3d te maken. Hier was het ongeveer hetzelfde verhaal. Op de div lukte het, maar op de after niet. Ik heb al een tijd moeten zoeken hoe je dit moest doen, want dit had ik nog nooit gedaan. Toen kwam ik erachter dat je dit kan doen door inset te gebruiken op een box shadow. Maar weer zoals net, een box-shadow kan niet op een driehoek. Ik heb niets anders gevonden dan een drop shadow gebruiken en deze naar beneden te laten gaan.
 
 ## Heb je nieuwe inzichten hoe je de kracht CSS kunt benutten (of juist niet).
 <img width="359" alt="Scherm­afbeelding 2023-02-16 om 20 56 41" src="https://user-images.githubusercontent.com/94405795/219476480-f1939816-3f79-43c8-8954-1fe0087f7fec.png">
-Gebruik maken van een clip-path voor vormen. De handvaten van de controller zijn erg lastig om te maken dus heb ik in Illustrator een vorm gemaakt en deze als clip path ingeladen om te stylen. Ook ben ik erachter gekomen dat je in Chrome in de inspector met de rechtermuisknop de selector van een HTML element kan kopiëren. Dit is heel handig als zoals mij erg diep met selectoren gaat beginnen en de weg kwijt bent.
+Gebruik maken van een clip-path voor vormen. De handvaten van de controller zijn erg lastig om te maken dus heb ik in Illustrator een vorm gemaakt en deze als clip path ingeladen om te stylen. Ook ben ik erachter gekomen dat je in Chrome in de inspector met de rechtermuisknop de selector van een HTML element kan kopiëren. Dit is heel handig als je zoals mij erg diep met selectoren gaat beginnen en de weg kwijt bent.
 
 ## Neem wijzigingen aan je 1e plan op.
-Voor de joystick mag ik geen JavaScript gebruiken, dus ik ga deze waarschijnlijk zoals hij nu is laten en geen gebruik maken van een slider. 
+Voor de joystick mag ik geen JavaScript gebruiken, dus ik ga deze waarschijnlijk zoals hij nu is laten en geen gebruik maken van een slider. Ook denk ik dat ik de triggers en dingen aan de bovenkant niet interactief ga maken. Naar al deze dingen kijk ik als ik eventueel tijd over heb
 
 ## Waar liggen je (nieuwe) uitdagingen voor komende week.
-Aankomende ga ik beginnen aan de andere kant van de controller. Ik ga beginnen met de knoppen voor het driehoekje, rondje, kruisje en vierkantje. Daarna hoop ik de kant die ik gemaakt heb ook voor rechterkant te gebruiken en hoop ik een eind te komen aan het middenstuk of zelfs de controller af te maken. 
+Aankomende ga ik beginnen met de andere kant van de controller. Ik ga beginnen met de knoppen voor het driehoekje, rondje, kruisje en vierkantje. Daarna hoop ik de kant die ik gemaakt heb ook voor rechterkant te gebruiken en hoop ik een eind te komen aan het middenstuk of zelfs de controller af te krijgen. 
 
