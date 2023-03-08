@@ -2,6 +2,8 @@
 ## Bespreek je eindresultaat. ('praatje met plaatjes').
 Bekijk het [eindresultaat](https://dennishva.github.io/css-to-the-rescue-2223/eindopdracht/)
 
+Helaas was er niet meer tijd dus heb ik het bedieningspaneel niet helemaal af kunnen maken. In Codepen was het idee al redelijk ver klaar. [codepen menu](https://codepen.io/graafd/pen/poOWQrw?editors=1000)
+
 ## Wat ging er soepel , wat was lastig en waar ben je trots op.
 Het maken van elementen en styling met selectoren ging de weken erg soepel, wat ik wel nog lastig vond was de has selector snappen en schaduwen zetten. Dit lukte niet altijd en soms was er geen oplossing voor te vinden. Ik ben het meest blij met hoe de controller eruit ziet, want ik vind hem erg lijken. 
 
